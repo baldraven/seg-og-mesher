@@ -1,0 +1,29 @@
+[package]
+name = "seg-mesher"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "seg-mesher"
+path = "src/main.rs"
+
+[lib]
+name = "seg_mesher"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+rayon = "1.10"
+
+# Segmentation dependencies (previously in segmentation crate)
+stl_io = "0.7"
+nalgebra = "0.32"
+chrono = "0.4"
+flate2 = "1.0"
+serde_json = "1.0"
+
+# Overlay-grid dependencies (from honeycomb workspace)
+honeycomb-core    = "0.10.1"
+rustc-hash = "2.1.1"
+thiserror = "2.0"
